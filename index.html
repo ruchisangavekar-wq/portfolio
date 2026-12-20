@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruchi Sangavekar | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="#" class="logo">Portfolio<span>.</span></a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <button class="hamburger" id="hamburger" aria-label="Open Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO / ABOUT SECTION -->
+
+    <section id="about" class="hero container">
+
+        <div class="hero-content">
+
+            <p class="greeting">Hello, I'm</p>
+
+            <h1>Ruchi Sangavekar</h1>
+
+            <h2>
+                I am a
+                <span id="typing-text" class="highlight"></span>
+                <span class="cursor">|</span>
+            </h2>
+
+            <p class="bio">
+                Passionate software developer specializing in building
+                responsive web applications, clean user interfaces,
+                and scalable backend systems. I love turning complex
+                problems into simple, intuitive digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn btn-primary">
+                    View My Work
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROFILE PHOTO -->
+
+        <div class="hero-image">
+
+            <img src="images/profile_photo_cropped.jpg"
+                 alt="Ruchi Sangavekar Profile Picture">
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+
+    <section id="education" class="section container">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <span class="timeline-date">2024 – Current</span>
+
+                <h3>Bachelor of Engineering in Information Technology</h3>
+
+                <h4>VPM College of Engineering, Mumbai University</h4>
+
+                <p>
+                    Focused on Full-Stack Web Development,
+                    Android Application Development, and
+                    Software Engineering. GPA: 9.0/10.0.
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <span class="timeline-date">2022 – 2024</span>
+
+                <h3>Higher Secondary Education</h3>
+
+                <h4>V.G. Vaze Kelkar College of Science</h4>
+
+                <p>
+                    Completed HSC with a focus on Physics,
+                    Chemistry, Biology and Mathematics.
+                    Percentage: 87%.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section id="projects" class="section container">
+
+        <h2 class="section-title">My Projects</h2>
+
+
+        <!-- PROJECT FILTERS -->
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="web">
+                Full-Stack Web
+            </button>
+
+            <button class="filter-btn" data-filter="database">
+                Android / Database
+            </button>
+
+        </div>
+
+
+        <!-- PROJECT CARDS -->
+
+        <div class="projects-grid">
+
+
+            <!-- PROJECT 1: TECH QUIZ PLATFORM -->
+
+            <div class="project-card" data-category="web">
+
+                <div>
+
+                    <div class="project-tag">FULL-STACK WEB</div>
+
+                    <span class="project-status completed">
+                        <i class="fas fa-check-circle"></i>
+                        Deployed
+                    </span>
+
+                    <h3>Tech Quiz Platform</h3>
+
+                    <p>
+                        An interactive and responsive technology quiz
+                        platform that allows users to participate in
+                        quizzes using their name and email. It provides
+                        instant scores, answer explanations, and
+                        replay functionality.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB Atlas</span>
+                        <span>Firebase Hosting</span>
+                        <span>JavaScript</span>
+                        <span>CSS3</span>
+                    </div>
+
+                </div>
+
+                <div class="project-links">
+
+                    <a href="https://lnkd.in/dd73rNkD"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fas fa-external-link-alt"></i>
+                        Live Demo
+
+                    </a>
+
+                    <a href="https://lnkd.in/p/gr_NrwFq"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fab fa-linkedin"></i>
+                        LinkedIn Post
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROJECT 2: VENDORSYNC -->
+
+            <div class="project-card" data-category="database">
+
+                <div>
+
+                    <div class="project-tag">ANDROID APPLICATION</div>
+
+                    <span class="project-status completed">
+                        <i class="fas fa-mobile-alt"></i>
+                        Android App
+                    </span>
+
+                    <h3>VendorSync – Inventory Management App</h3>
+
+                    <p>
+                        An Android-based inventory management
+                        application designed to help vendors manage
+                        products, track sales, monitor payments,
+                        and identify low-stock products using
+                        Firebase Realtime Database.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>Java</span>
+                        <span>Android Studio</span>
+                        <span>Firebase Authentication</span>
+                        <span>Firebase Realtime Database</span>
+                    </div>
+
+                </div>
+
+                <div class="project-links">
+
+                    <button class="view-project-btn"
+                            data-project="vendorsync">
+
+                        <i class="fas fa-eye"></i>
+                        View Project
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROJECT 3: CLUBHOUSE -->
+
+            <div class="project-card" data-category="web">
+
+                <div>
+
+                    <div class="project-tag">FULL-STACK WEB</div>
+
+                    <span class="project-status development">
+                        <i class="fas fa-code"></i>
+                        In Development
+                    </span>
+
+                    <h3>
+                        Clubhouse Slot Booking & Management System
+                    </h3>
+
+                    <p>
+                        A full-stack web application that enables users
+                        to book clubhouse time slots and select
+                        different sports and activities.
+                    </p>
+
+                    <p>
+                        Implemented automated slot management to
+                        prevent duplicate reservations, along with
+                        cancellation rules restricting users from
+                        cancelling bookings within one hour of
+                        the scheduled slot.
+                    </p>
+                    <div class="tech-stack">
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB</span>
+                        <span>REST API</span>
+                        <span>CSS</span>
+                    </div>
+
+                </div>
+
+                <div class="project-links">
+
+                    <button class="view-project-btn"
+                            data-project="clubhouse">
+
+                        <i class="fas fa-eye"></i>
+                        View Project
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PROJECT DETAILS POPUP -->
+
+    <div class="project-modal" id="project-modal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="close-modal"
+                    aria-label="Close project details">
+
+                <i class="fas fa-times"></i>
+
+            </button>
+
+            <div id="modal-body"></div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact" class="section container">
+
+        <h2 class="section-title">Get In Touch</h2>
+
+        <div class="contact-wrapper">
+
+            <div class="contact-info">
+
+                <h3>Let's work together</h3>
+
+                <p>
+                    Have a project in mind, a job opportunity,
+                    or just want to say hello? Fill out the form
+                    and I'll get back to you soon.
+                </p>
+
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>ruchisangavekar@gmail.com</span>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Mumbai, India</span>
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/ruchisangavekar-wq"
+                       aria-label="GitHub"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fab fa-github"></i>
+
+                    </a>
+
+                    <a href="https://linkedin.com/in/ruchisangavekar"
+                       aria-label="LinkedIn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fab fa-linkedin"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <form id="contact-form" class="contact-form">
+
+                <input type="hidden"
+                       name="access_key"
+                       value="cff8dae1-bd3b-4da3-a5a5-e6175fbb0fdb">
+
+                <div class="form-group">
+
+                    <input type="text"
+                           name="name"
+                           placeholder="Your Name"
+                           required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <input type="email"
+                           name="email"
+                           placeholder="Your Email"
+                           required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <textarea name="message"
+                              rows="5"
+                              placeholder="Your Message"
+                              required></textarea>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Send Message
+                </button>
+
+                <p id="form-status" class="form-status"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy;
+            <span id="year"></span>
+            Ruchi Sangavekar. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
